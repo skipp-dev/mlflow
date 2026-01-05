@@ -9,7 +9,7 @@ absl-py==2.1.0
     # via rouge-score
 aiohappyeyeballs==2.4.3
     # via aiohttp
-aiohttp==3.10.10
+aiohttp==3.13.3
     # via
     #   datasets
     #   fsspec
@@ -431,7 +431,7 @@ prompt-toolkit==3.0.48
     # via ipython
 propcache==0.2.0
     # via yarl
-protobuf==4.25.5
+protobuf==4.25.8
     # via
     #   -r skinny-requirements.txt
     #   googleapis-common-protos
@@ -516,7 +516,7 @@ regex==2024.9.11
     # via
     #   nltk
     #   tiktoken
-requests==2.32.3
+requests==2.32.4
     # via
     #   -r skinny-requirements.txt
     #   azure-core
@@ -547,7 +547,7 @@ ruff==0.6.4
     # via -r lint-requirements.txt
 s3transfer==0.10.3
     # via boto3
-scikit-learn==1.5.2
+scikit-learn==1.8.0
     # via
     #   -r core-requirements.txt
     #   flaml
@@ -650,7 +650,7 @@ tomli==2.0.2
     #   clint
     #   coverage
     #   pytest
-tornado==6.4.1
+tornado==6.5
     # via
     #   ipykernel
     #   jupyter-client
